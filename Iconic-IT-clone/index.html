@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICONIC IT</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/ICONIC-IT-LOGO.png" type="image/png">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-text"><span class="iconic">ICONIC </span><span class="it">IT</span></div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-iconic">ICONIC </span><span class="logo-it">IT</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home"><h3>Home</h3></a></li>
+            <li><a href="#services"><h3>Services</h3></a></li>
+            <li><a href="/products.html"><h3>Products</h3></a></li>
+            <li><a href="#about"><h3>About</h3></a></li>
+            <li><a href="#contact"><h3>Contact</h3></a></li>
+        </ul>
+        <div class="mobile-menu" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>Your One-Stop Tech Destination</span>
+            </div>
+            <h1>
+                Style Your Work
+                <span>Elevate Your Impact!</span>
+            </h1>
+            <p>Empowering cutting-edge computer solutions with premium hardware, expert support and innovative technology for both corporate and individual clients.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    <i class="fas fa-shopping-bag"></i>
+                    Shop Now
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i>
+                    Contact Us
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <video autoplay muted loop class="hero-video" poster="path-to-your-poster-image.jpg">
+            <source src="/ii--.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="scroll-indicator">
+            
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <div class="section-tag">What We Provide</div>
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">We provide comprehensive IT solutions tailored to meet your business and personal computing needs</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <h3>Desktop Solutions</h3>
+                <p>We provide all brands of desktops and accessories. We also offer high-quality desktops at competitive prices.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>Laptop Solutions</h3>
+                <p>We provide all brands of laptops and accessories. Our laptops are thoroughly tested and come with Company Standard warranty.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3>Server Solutions</h3>
+                <p>We offer servers and server accessories. Our servers are perfect for businesses looking for cost-effective solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <div class="section-tag">Our Collection</div>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Discover our range of premium laptops from top brands</p>
+        </div>
+        
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be dynamically inserted here -->
+        </div>
+        <div class="product-page">
+            <div class="hero-buttons">
+                <a href="/products.html" class="btn btn-primary">
+                    <i class="fas fa-shopping-bag"></i>
+                    Explore More
+                </a>
+        </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop" alt="Our Team">
+            </div>
+            <div class="about-content">
+                <div class="section-tag" style="margin-bottom: 1rem;">About Us</div>
+                <h2>ICONIC IT Computer Store - <span>Your Trusted Tech Partner</span></h2>
+                <p>ICONIC IT is a leading computer hardware and networking company, pioneering in sales, service, and rental solutions for both corporate and individual clients. We offer a wide range of cutting-edge technology products and expert support to meet all your computing needs.</p>
+                
+                <div class="mission-box">
+                    <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                    <p><strong>"To provide high quality products that combine performance with value pricing while establishing a successful relationship with our customers and suppliers."</strong></p>
+                </div>
+                
+                <ul class="values-list">
+                    <li>Supply of Laptops, Desktops, Workstations, Servers, Printers, and Networking Products from leading global brands.</li>
+                    <li>Best pricing with bulk order benefits and quick delivery, Value for money.</li>
+                    <li>Courteous and pleasant service consistent with professionalism.</li>
+                    <li>Honest and effective consultation and advice.</li>
+                    <li>Fast response time and dedicated customer support.</li>
+                    <li>Continuous improvement in the service offered.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <div class="section-tag">Get In Touch</div>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">We know that our clients have unique needs. Send us a message, and we will get back to you soon.</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <a href="mailto:shobha@iconic-it.in">shobha@iconic-it.in</a><br>
+                    <a href="mailto:shivaji@iconic-it.in">shivaji@iconic-it.in</a><br>
+                    <a href="mailto:contact@iconic-it.in">contact@iconic-it.in</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <a href="tel:+918951819665">+91 8951819665</a><br>
+                    <a href="tel:+919632431598">+91 9632431598</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>No.49, Vysya Bank Colony,<br>
+                    100 Feet Ring Rd, 2nd Stage,<br>
+                    BTM 2nd Stage, Bengaluru,<br>
+                    Karnataka 560076</p>
+                </div>
+                
+                <div class="contact-card hours-box">
+                    <div class="contact-card-icon" style="background: linear-gradient(135deg, var(--accent), #fbbf24);">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Business Hours</h3>
+                    <p>Open Today: 10:00 AM - 8:00 PM<br>
+                    Monday - Saturday</p>
+                </div>
+                
+                <a href="https://wa.me/918951819665" class="btn btn-primary" style="text-align: center; justify-content: center;">
+                    <i class="fab fa-whatsapp"></i>
+                    Message on WhatsApp
+                </a>
+            </div>
+            
+            <div class="contact-form-wrapper">
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="contactName" name="contactName" required placeholder="Radha Krishna">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required placeholder="radhakrishna@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="contactPhone" maxlength="10" pattern="[0-9]{10}" required placeholder="1234567890">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="contactMessage" name="contactMessage" required placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+               <!-- Companies We Deal With -->
+<div class="brands-section">
+    <h2 class="brands-heading">Companies we deal with</h2>
+
+    <marquee behavior="scroll" direction="left" scrollamount="10" class="brands-marquee">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg" alt="HP">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" alt="Dell">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Lenovo_Global_Corporate_Logo.png" alt="Lenovo">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Acer_2011.svg" alt="Acer">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Intel-logo-2022.png" alt="Intel">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Samsung_old_logo_before_year_2015.svg" alt="Samsung">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/AMD_Logo.svg" alt="AMD Ryzen">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg" alt="HP">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" alt="Dell">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Lenovo_Global_Corporate_Logo.png" alt="Lenovo">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Acer_2011.svg" alt="Acer">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Intel-logo-2022.png" alt="Intel">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Samsung_old_logo_before_year_2015.svg" alt="Samsung">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/AMD_Logo.svg" alt="AMD Ryzen">
+
+    </marquee>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="map-section">
+        <iframe 
+            class="map-container"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3696.444926553415!2d77.60009547484033!3d12.916550787393799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15a7a38969af%3A0x7b69120edbb7e86b!2sICONIC%20IT!5e1!3m2!1sen!2sin!4v1772515794928!5m2!1sen!2sin"
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><span class="logo-iconic">ICONIC </span><span class="logo-it">IT</span></div>
+                <p>Your trusted partner for all computer hardware, networking solutions, and IT services. Quality products, expert support, and value for money.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/iconic_it_/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918951819665"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="/products.html">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="/products.html#fas fa-laptop">Laptops</a></li>
+                    <li><a href="/products.html#fas fa-recycle">Refurbished</a></li>
+                    <li><a href="/products.html#fas fa-headset">Accessories</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Connect Us with Email</h4>
+                <p style="color: var(--gray); margin-bottom: 1rem;">Give your requirments through email</p>
+                <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+    <input type="email" id="Email" name="Email" required placeholder="Your email">
+
+    <button type="submit" id="newsletterBtn">
+        <span class="arrow"><i class="fas fa-arrow-right"></i></span>
+        <span class="loader"></span>
+    </button>
+</form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 ICONIC IT | All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

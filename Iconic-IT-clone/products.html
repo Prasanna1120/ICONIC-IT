@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICONIC IT / Products</title>
+     <link rel="icon" href="/ICONIC-IT-LOGO.png" type="image/png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/products.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-text">ICONIC IT</div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+ 
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'">
+           <span class="logo-iconic">ICONIC </span><span class="logo-it">IT</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#home"><h3>Home</h3></a></li>
+            <li><a href="index.html#services"><h3>Services</h3></a></li>
+            <li><a href="products.html" class="active"><h3>Products</h3></a></li>
+            <li><a href="index.html#about"><h3>About</h3></a></li>
+            <li><a href="index.html#contact"><h3>Contact</h3></a></li>
+        </ul>
+        <div class="mobile-menu" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Products Header -->
+    <section class="products-header">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="header-content">
+            <div class="hero-badge">
+                <i class="fas fa-laptop"></i>
+                <span>Our Collection</span>
+            </div>
+            <h1>Explore Our <span>Products</span></h1>
+            <p>Discover premium technology solutions from top brands worldwide</p>
+            
+            <!-- Category Menu -->
+            <div class="category-menu">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-th-large"></i>
+                    <span>All Products</span>
+                </button>
+                <button class="category-btn" data-category="new-laptops">
+                    <i class="fas fa-laptop"></i>
+                    <span>New Laptops</span>
+                </button>
+                <button class="category-btn" data-category="refurbished">
+                    <i class="fas fa-recycle"></i>
+                    <span>Refurbished Laptops</span>
+                </button>
+                <button class="category-btn" data-category="accessories">
+                    <i class="fas fa-headset"></i>
+                    <span>Accessories</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be rendered here by JavaScript -->
+        </div>
+        <div class="no-products" id="noProducts" style="display: none;">
+            <i class="fas fa-search"></i>
+            <h3>No products found in this category</h3>
+            <p>Check back soon for new arrivals!</p>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content" id="modalContent">
+            <button class="modal-close" id="modalCloseBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-iconic">ICONIC </span><span class="logo-it">IT</span>
+                </div>
+                <p>Your trusted partner for all computer hardware, networking solutions, and IT services.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/iconic_it_/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918951819665"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#" onclick="filterProducts('new-laptops'); return false;">New Laptops</a></li>
+                    <li><a href="#" onclick="filterProducts('refurbished'); return false;">Refurbished</a></li>
+                    <li><a href="#" onclick="filterProducts('accessories'); return false;">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Connect Us with Email</h4>
+                <p style="color: var(--gray); margin-bottom: 1rem;">Give your requirments through email</p>
+                <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                    <input type="email" id="Email" name="Email" required placeholder="Your email">
+                    <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ICONIC IT | All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="/products.js"></script>
+</body>
+</html>
